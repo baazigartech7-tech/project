@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>media query</title>
+  <style>
+ .box {
+  background-color: #181212;
+  color: white;
+  font-size: 400px;
+  width: 600px;
+  height: 500px;
+ }
+@media screen and (max-width:480px) {
+ .box {
+  background-color: #b02424;
+  width: 200px;
+  height: 200px;
+font-size: 10px};
+}
+
+@media (min-width : 481px ) and (max-width : 834px){
+  .box{
+      background-color: #169c0f;
+  width: 400px;
+  height: 400px;
+font-size: 30px};
+  }
+
+  </style>
+</head>
+<body>
+<div class="box">
+  box
+</div>
+
+</body>
+</html>
